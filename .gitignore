@@ -1,0 +1,3 @@
+kubectl
+*.tar.gz
+get_helm.sh

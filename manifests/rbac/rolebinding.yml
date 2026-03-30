@@ -1,0 +1,17 @@
+# Link bot-alpha
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: bot-alpha-binding
+  namespace: akshaykrishna2810-dev
+subjects:
+- kind: ServiceAccount
+  name: bot-alpha
+  apiGroup: ""
+roleRef:
+  kind: ClusterRole 
+  name: global-pod-reader 
+  apiGroup: rbac.authorization.k8s.io
+
+
